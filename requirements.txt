@@ -1,0 +1,9 @@
+streamlit
+requests
+openai
+python-dotenv
+fpdf
+watchdog
+ibm-watson>=7.0.0
+ibm-cloud-sdk-core>=3.17.0
+ibm-watsonx-ai
